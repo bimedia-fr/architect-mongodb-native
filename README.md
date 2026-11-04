@@ -84,7 +84,6 @@ module.exports = function setup(options, imports, register) {
 ### Options
 * url : mongoclient connect url
 * config : additionnal connection parameter
-* config.logger: ['error', 'info', 'debug'] enable mongodb driver logs with the selected level.
 
 ### multiple connections
 
