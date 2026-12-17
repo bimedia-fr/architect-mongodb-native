@@ -1,6 +1,6 @@
 {
     "name": "architect-mongodb-native",
-    "version": "4.0.2",
+    "version": "5.0.0",
     "description": "Expose a mongodb client as architect plugin.",
     "main": "src/index.js",
     "types": "types/index.d.ts",
